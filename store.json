@@ -1,7 +1,7 @@
 {
   "icon": "icon.png",
   "banner": "icon.png",
-  "requirements": ["RGH / JTAG or BadUpdate", "Aurora or FreeStyle Dash"],
+  "requirements": ["RGH / JTAG or BadUpdate", "Aurora"],
   "featured": false,
   "download": ".zip"
 }
