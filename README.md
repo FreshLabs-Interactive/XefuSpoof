@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="icon.png" alt="XefuSpoof" width="160">   
+</p>
+
 # Xefu Spoof
 
 **Version 1.0** · by **FreshLabs** · an Aurora utility script for modded Xbox 360 consoles
